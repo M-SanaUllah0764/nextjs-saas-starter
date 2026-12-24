@@ -1,2 +1,59 @@
-# nextjs-saas-starter
-Production-minded SaaS starter with Next.js, TypeScript, auth, Stripe subscriptions, and an admin dashboard
+# Next.js SaaS Starter
+
+A production-minded SaaS starter built with Next.js and TypeScript — authentication with role-based access, Stripe subscriptions with idempotent webhooks, and an admin dashboard, backed by PostgreSQL.
+
+> **Status:** Under active development. This project is being built in small, complete daily increments. Features marked _planned_ below are on the [roadmap](docs/roadmap.md) and are not implemented yet.
+
+## Why this exists
+
+Most SaaS starters either skip the hard parts (webhook idempotency, subscription state, access control) or bury them under so much boilerplate that the code is hard to learn from. This starter keeps the architecture explicit and readable: every layer — auth, billing, data, dashboard — is small enough to understand and solid enough to build on.
+
+## Tech stack
+
+| Layer | Choice |
+| --- | --- |
+| Framework | Next.js (App Router) + React |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Database | PostgreSQL with Drizzle ORM |
+| Auth | Session-based auth with role-based access control (RBAC) |
+| Payments | Stripe Checkout, Customer Portal, webhooks |
+| Validation | Zod |
+| Testing | Vitest |
+| Tooling | Docker, GitHub Actions CI |
+
+## Features
+
+- [ ] Email/password authentication with hashed passwords and secure sessions _(planned)_
+- [ ] Role-based access control (admin / member) _(planned)_
+- [ ] PostgreSQL schema for users, organizations, and subscriptions _(planned)_
+- [ ] Stripe Checkout for subscription sign-up _(planned)_
+- [ ] Idempotent Stripe webhook handling for the full subscription lifecycle _(planned)_
+- [ ] Subscription management (upgrade, downgrade, cancel) via Stripe Customer Portal _(planned)_
+- [ ] Admin dashboard: users, subscriptions, and revenue overview _(planned)_
+- [ ] Zod validation on all inputs and API routes _(planned)_
+- [ ] Unit tests for billing and access-control logic _(planned)_
+- [ ] Docker setup and GitHub Actions CI _(planned)_
+
+See [docs/roadmap.md](docs/roadmap.md) for the build order and [docs/architecture.md](docs/architecture.md) for the design.
+
+## Getting started
+
+The application scaffold is the first roadmap milestone. Once it lands, setup will be:
+
+```bash
+git clone https://github.com/M-SanaUllah0764/nextjs-saas-starter.git
+cd nextjs-saas-starter
+cp .env.example .env   # fill in database and Stripe keys
+npm install
+npm run dev
+```
+
+Until then, this repository contains the project documentation and architecture.
+
+## Author
+
+**Muhammad Sanaullah** — Team Lead & Full Stack Engineer (React, Next.js, Node.js, TypeScript), Lahore, Pakistan.
+[Portfolio](https://m-sanaullah.netlify.app) · [LinkedIn](https://www.linkedin.com/in/m-sanaullah-eng/) · [GitHub](https://github.com/M-SanaUllah0764)
+
+Open to remote roles and freelance projects.
