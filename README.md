@@ -24,6 +24,7 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 
 ## Features
 
+- [x] Next.js App Router scaffold with TypeScript, Tailwind CSS, ESLint, and a landing page shell
 - [ ] Email/password authentication with hashed passwords and secure sessions _(planned)_
 - [ ] Role-based access control (admin / member) _(planned)_
 - [ ] PostgreSQL schema for users, organizations, and subscriptions _(planned)_
@@ -39,17 +40,15 @@ See [docs/roadmap.md](docs/roadmap.md) for the build order and [docs/architectur
 
 ## Getting started
 
-The application scaffold is the first roadmap milestone. Once it lands, setup will be:
-
 ```bash
 git clone https://github.com/M-SanaUllah0764/nextjs-saas-starter.git
 cd nextjs-saas-starter
-cp .env.example .env   # fill in database and Stripe keys
+cp .env.example .env   # fill in database and Stripe keys as those milestones land
 npm install
 npm run dev
 ```
 
-Until then, this repository contains the project documentation and architecture.
+Open http://localhost:3000. Other scripts: `npm run build`, `npm run typecheck`, `npm run lint`.
 
 ## Author
 
