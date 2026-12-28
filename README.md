@@ -25,8 +25,8 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 ## Features
 
 - [x] Next.js App Router scaffold with TypeScript, Tailwind CSS, ESLint, and a landing page shell
-- [ ] Email/password authentication with hashed passwords and secure sessions _(planned)_
-- [ ] Role-based access control (admin / member) _(planned)_
+- [x] Email/password authentication with scrypt-hashed passwords and server-side sessions ([docs/auth.md](docs/auth.md))
+- [x] Role-based access control guards (admin / member) for protected pages
 - [x] PostgreSQL schema for users, organizations, sessions, and subscriptions (Drizzle ORM, with migrations)
 - [ ] Stripe Checkout for subscription sign-up _(planned)_
 - [ ] Idempotent Stripe webhook handling for the full subscription lifecycle _(planned)_

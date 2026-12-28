@@ -20,6 +20,12 @@ export function SiteHeader() {
           >
             GitHub
           </a>
+          <Link
+            href="/sign-in"
+            className="hover:text-zinc-900 dark:hover:text-zinc-100"
+          >
+            Sign in
+          </Link>
         </nav>
       </div>
     </header>
