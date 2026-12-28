@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import { SiteHeader } from "@/components/site-header";
 import { signOut } from "@/lib/auth/actions";
@@ -35,10 +36,16 @@ export default async function DashboardPage() {
         <section className="mt-10 rounded-xl border border-zinc-200 p-6 dark:border-zinc-800">
           <h2 className="font-semibold">Your subscription</h2>
           <p className="mt-2 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
-            Billing lands with the Stripe milestone. This page already sits
-            behind a real session and role guard, so the checkout and
-            subscription screens can build straight on top of it.
+            Subscribe through Stripe Checkout. Your subscription status is
+            synced from Stripe webhooks, so it can take a few seconds to
+            appear here after paying.
           </p>
+          <Link
+            href="/pricing"
+            className="mt-4 inline-block rounded-lg bg-zinc-900 px-4 py-2 text-sm font-medium text-white dark:bg-zinc-100 dark:text-zinc-900"
+          >
+            View plans
+          </Link>
         </section>
       </main>
     </div>

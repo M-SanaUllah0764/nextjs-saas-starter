@@ -8,11 +8,17 @@ export function SiteHeader() {
           Next.js SaaS Starter
         </Link>
         <nav className="flex items-center gap-6 text-sm text-zinc-600 dark:text-zinc-400">
-          <Link href="#features" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+          <Link href="/#features" className="hover:text-zinc-900 dark:hover:text-zinc-100">
             Features
           </Link>
-          <Link href="#stack" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+          <Link href="/#stack" className="hover:text-zinc-900 dark:hover:text-zinc-100">
             Stack
+          </Link>
+          <Link
+            href="/pricing"
+            className="hover:text-zinc-900 dark:hover:text-zinc-100"
+          >
+            Pricing
           </Link>
           <a
             href="https://github.com/M-SanaUllah0764/nextjs-saas-starter"

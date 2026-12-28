@@ -28,7 +28,7 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 - [x] Email/password authentication with scrypt-hashed passwords and server-side sessions ([docs/auth.md](docs/auth.md))
 - [x] Role-based access control guards (admin / member) for protected pages
 - [x] PostgreSQL schema for users, organizations, sessions, and subscriptions (Drizzle ORM, with migrations)
-- [ ] Stripe Checkout for subscription sign-up _(planned)_
+- [x] Stripe Checkout for subscription sign-up, with one Stripe Customer per user ([docs/billing.md](docs/billing.md))
 - [ ] Idempotent Stripe webhook handling for the full subscription lifecycle _(planned)_
 - [ ] Subscription management (upgrade, downgrade, cancel) via Stripe Customer Portal _(planned)_
 - [ ] Admin dashboard: users, subscriptions, and revenue overview _(planned)_
@@ -43,7 +43,7 @@ See [docs/roadmap.md](docs/roadmap.md) for the build order and [docs/architectur
 ```bash
 git clone https://github.com/M-SanaUllah0764/nextjs-saas-starter.git
 cd nextjs-saas-starter
-cp .env.example .env   # set DATABASE_URL; Stripe keys come with the billing milestone
+cp .env.example .env   # set DATABASE_URL and Stripe keys/prices (docs/billing.md)
 npm install
 npm run db:migrate     # create the tables (see docs/database.md)
 npm run dev
