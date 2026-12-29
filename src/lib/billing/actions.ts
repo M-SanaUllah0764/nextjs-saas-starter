@@ -35,7 +35,7 @@ async function ensureStripeCustomer(user: User): Promise<string> {
 /**
  * Start a subscription Checkout Session for the chosen plan and send the
  * user to Stripe's hosted checkout page. The subscription itself is synced
- * back into our database by the webhook handler (next milestone) — the
+ * back into our database by the webhook handler — the
  * success redirect alone is never trusted as proof of payment.
  */
 export async function createCheckoutSession(formData: FormData) {

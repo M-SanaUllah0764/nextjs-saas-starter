@@ -17,8 +17,7 @@ Checkout Session and later syncs the result from webhooks.
 4. Stripe redirects back to `/billing/success`, which asks Stripe whether
    that session is actually paid. The redirect itself proves nothing.
 5. The subscription row in our database is written by the webhook handler
-   (next milestone), not by the success page. Until webhooks land, a paid
-   subscription exists in Stripe but does not yet show on the dashboard.
+   (see [webhooks.md](webhooks.md)), not by the success page.
 
 ## Setup
 

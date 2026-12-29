@@ -29,7 +29,7 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 - [x] Role-based access control guards (admin / member) for protected pages
 - [x] PostgreSQL schema for users, organizations, sessions, and subscriptions (Drizzle ORM, with migrations)
 - [x] Stripe Checkout for subscription sign-up, with one Stripe Customer per user ([docs/billing.md](docs/billing.md))
-- [ ] Idempotent Stripe webhook handling for the full subscription lifecycle _(planned)_
+- [x] Idempotent Stripe webhook handling for the full subscription lifecycle ([docs/webhooks.md](docs/webhooks.md))
 - [ ] Subscription management (upgrade, downgrade, cancel) via Stripe Customer Portal _(planned)_
 - [ ] Admin dashboard: users, subscriptions, and revenue overview _(planned)_
 - [ ] Zod validation on all inputs and API routes _(planned)_
