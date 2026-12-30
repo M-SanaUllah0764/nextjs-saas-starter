@@ -68,3 +68,27 @@ export async function createCheckoutSession(formData: FormData) {
   if (!session.url) redirect("/pricing?error=checkout-failed");
   redirect(session.url);
 }
+
+/**
+ * Send the user to the Stripe Customer Portal, where they can upgrade,
+ * downgrade, cancel, and update their payment method on Stripe's hosted
+ * pages. Changes made there come back through the webhook handler, which
+ * keeps the local subscription row in sync — this action never writes
+ * subscription state itself.
+ *
+ * A user with no Stripe Customer has never checked out, so there is
+ * nothing to manage yet: send them to pricing instead of creating an
+ * empty customer just to open the portal.
+ */
+export async function createPortalSession() {
+  const user = await requireUser();
+
+  if (!user.stripeCustomerId) redirect("/pricing");
+
+  const session = await getStripe().billingPortal.sessions.create({
+    customer: user.stripeCustomerId,
+    return_url: `${getAppUrl()}/dashboard`,
+  });
+
+  redirect(session.url);
+}

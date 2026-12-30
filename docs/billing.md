@@ -39,3 +39,6 @@ can never drift apart. A plan whose Price ID is missing shows as
 
 Never commit a real `.env`. Only the placeholders in `.env.example` belong
 in git.
+
+After subscribing, users upgrade, downgrade, or cancel in the Stripe
+Customer Portal — see [subscription-management.md](subscription-management.md).
