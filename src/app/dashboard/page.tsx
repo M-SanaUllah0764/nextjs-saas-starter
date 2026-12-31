@@ -36,14 +36,24 @@ export default async function DashboardPage() {
               Signed in as {user.email} · role: {user.role}
             </p>
           </div>
-          <form action={signOut}>
-            <button
-              type="submit"
-              className="rounded-lg border border-zinc-300 px-4 py-2 text-sm font-medium dark:border-zinc-700"
-            >
-              Sign out
-            </button>
-          </form>
+          <div className="flex flex-wrap gap-3">
+            {user.role === "admin" && (
+              <Link
+                href="/admin"
+                className="rounded-lg border border-zinc-300 px-4 py-2 text-sm font-medium dark:border-zinc-700"
+              >
+                Admin dashboard
+              </Link>
+            )}
+            <form action={signOut}>
+              <button
+                type="submit"
+                className="rounded-lg border border-zinc-300 px-4 py-2 text-sm font-medium dark:border-zinc-700"
+              >
+                Sign out
+              </button>
+            </form>
+          </div>
         </div>
 
         <section className="mt-10 rounded-xl border border-zinc-200 p-6 dark:border-zinc-800">

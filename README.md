@@ -31,7 +31,7 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 - [x] Stripe Checkout for subscription sign-up, with one Stripe Customer per user ([docs/billing.md](docs/billing.md))
 - [x] Idempotent Stripe webhook handling for the full subscription lifecycle ([docs/webhooks.md](docs/webhooks.md))
 - [x] Subscription management (upgrade, downgrade, cancel) via Stripe Customer Portal, with live status on the dashboard ([docs/subscription-management.md](docs/subscription-management.md))
-- [ ] Admin dashboard: users, subscriptions, and revenue overview _(planned)_
+- [x] Admin dashboard (admin role only): user and subscription counts, status breakdown, plan mix, recent sign-ups ([docs/admin.md](docs/admin.md))
 - [ ] Zod validation on all inputs and API routes _(planned)_
 - [ ] Unit tests for billing and access-control logic _(planned)_
 - [ ] Docker setup and GitHub Actions CI _(planned)_
