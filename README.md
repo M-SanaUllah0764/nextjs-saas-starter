@@ -32,8 +32,8 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 - [x] Idempotent Stripe webhook handling for the full subscription lifecycle ([docs/webhooks.md](docs/webhooks.md))
 - [x] Subscription management (upgrade, downgrade, cancel) via Stripe Customer Portal, with live status on the dashboard ([docs/subscription-management.md](docs/subscription-management.md))
 - [x] Admin dashboard (admin role only): user and subscription counts, status breakdown, plan mix, recent sign-ups ([docs/admin.md](docs/admin.md))
+- [x] Unit tests (Vitest) for billing access rules, plan/price resolution, and password hashing ([docs/testing.md](docs/testing.md))
 - [ ] Zod validation on all inputs and API routes _(planned)_
-- [ ] Unit tests for billing and access-control logic _(planned)_
 - [ ] Docker setup and GitHub Actions CI _(planned)_
 
 See [docs/roadmap.md](docs/roadmap.md) for the build order and [docs/architecture.md](docs/architecture.md) for the design.
@@ -49,7 +49,7 @@ npm run db:migrate     # create the tables (see docs/database.md)
 npm run dev
 ```
 
-Open http://localhost:3000. Other scripts: `npm run build`, `npm run typecheck`, `npm run lint`.
+Open http://localhost:3000. Other scripts: `npm test`, `npm run build`, `npm run typecheck`, `npm run lint`.
 
 ## Author
 
