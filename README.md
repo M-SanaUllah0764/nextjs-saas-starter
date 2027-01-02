@@ -34,7 +34,7 @@ Most SaaS starters either skip the hard parts (webhook idempotency, subscription
 - [x] Admin dashboard (admin role only): user and subscription counts, status breakdown, plan mix, recent sign-ups ([docs/admin.md](docs/admin.md))
 - [x] Unit tests (Vitest) for billing access rules, plan/price resolution, and password hashing ([docs/testing.md](docs/testing.md))
 - [ ] Zod validation on all inputs and API routes _(planned)_
-- [ ] Docker setup and GitHub Actions CI _(planned)_
+- [x] Docker image (standalone output, non-root) + Docker Compose with PostgreSQL, and GitHub Actions CI for typecheck/lint/test/build ([docs/deployment.md](docs/deployment.md))
 
 See [docs/roadmap.md](docs/roadmap.md) for the build order and [docs/architecture.md](docs/architecture.md) for the design.
 
@@ -50,6 +50,8 @@ npm run dev
 ```
 
 Open http://localhost:3000. Other scripts: `npm test`, `npm run build`, `npm run typecheck`, `npm run lint`.
+
+Prefer containers? `docker compose up -d db`, run the migration, then `docker compose up --build app` — see [docs/deployment.md](docs/deployment.md).
 
 ## Author
 
